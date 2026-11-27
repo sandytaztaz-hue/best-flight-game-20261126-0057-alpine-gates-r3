@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alpine Gates — Seven Gates Over the Snow Valley</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1526; height: 100%; overflow: hidden; }
+  #wrap { position: relative; width: 100vw; height: 100vh; }
+  canvas { display: block; width: 100vw; height: 100vh; }
+  #hint {
+    position: absolute; left: 10px; bottom: 8px; z-index: 5;
+    font: 12px/1.4 Verdana, sans-serif; color: #dfe9f5;
+    background: rgba(8, 18, 34, 0.62); padding: 5px 9px; border-radius: 6px;
+    pointer-events: none;
+  }
+  #muteBtn {
+    position: absolute; right: 10px; top: 10px; z-index: 5;
+    font: 13px Verdana, sans-serif; color: #0b1526; background: #ffd166;
+    border: 0; border-radius: 6px; padding: 7px 12px; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">Arrows / WASD steer &nbsp;·&nbsp; Shift throttle up, Ctrl throttle down &nbsp;·&nbsp; C cockpit view &nbsp;·&nbsp; M mute &nbsp;·&nbsp; Enter start &nbsp;·&nbsp; H hangar</div>
+  <button id="muteBtn" type="button">Sound: ON</button>
+</div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
